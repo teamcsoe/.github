@@ -6,7 +6,7 @@ We are constantly working on the game, improving and becoming the standard for f
 
 Stay curious!
 Buck
----
+-----
 
 [Clear Skies over Elulka](https://www.roblox.com/games/80649348596492/Clear-Skies-Over-Elulka)
 
