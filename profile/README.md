@@ -5,6 +5,7 @@ Hello CSOE players! Thank you for fiddling around to get here. We appreciate you
 We are constantly working on the game, improving and becoming the standard for future roleplay games on Roblox. 
 
 Stay curious!
+
 Buck
 
 -----
